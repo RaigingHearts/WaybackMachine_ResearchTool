@@ -1,0 +1,414 @@
+{
+  "tool": "WaybackMachine_ResearchTool",
+  "tool_version": "0.1",
+  "targets": [
+    {
+      "name": "morseqcode",
+      "url": "http://www.ab.cyberhome.ne.jp/~vocj/detasyu/morseqcode.htm",
+      "snapshots": [
+        {
+          "timestamp": "20250708162528",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "http://www.ab.cyberhome.ne.jp/~vocj/detasyu/morseqcode.htm",
+          "archive_url": "https://web.archive.org/web/20250708162528/http://www.ab.cyberhome.ne.jp/~vocj/detasyu/morseqcode.htm",
+          "digest": "FICFPRLWOPZAZVAK2HQ2A3I2BYJTQNUN",
+          "length": "13157",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 300154,
+            "sha256": "855dedcec91d2a5e0233b0d1b5f311c86160460b397cb24cb5e1c35d1a61aa2d"
+          },
+          "local_file": "morseqcode_20250708162528.html"
+        },
+        {
+          "timestamp": "20260316092749",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "http://www.ab.cyberhome.ne.jp/~vocj/detasyu/morseqcode.htm",
+          "archive_url": "https://web.archive.org/web/20260316092749/http://www.ab.cyberhome.ne.jp/~vocj/detasyu/morseqcode.htm",
+          "digest": "FICFPRLWOPZAZVAK2HQ2A3I2BYJTQNUN",
+          "length": "14274",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 300137,
+            "sha256": "b14ac440fce3c24db15ed2d6209822086e3b46cc3e7a7b2545f4006e1923946e"
+          },
+          "local_file": "morseqcode_20260316092749.html"
+        }
+      ],
+      "lookup_error": null
+    },
+    {
+      "name": "scout_morse_pdf",
+      "url": "http://scout.o.oo7.jp/mourusu.pdf",
+      "snapshots": [
+        {
+          "timestamp": "20201109233656",
+          "statuscode": "200",
+          "mimetype": "application/pdf",
+          "original": "http://scout.o.oo7.jp/mourusu.pdf",
+          "archive_url": "https://web.archive.org/web/20201109233656/http://scout.o.oo7.jp/mourusu.pdf",
+          "digest": "FF4NBBIW4AOKIKN24VZ3S7TZWVKUI6LW",
+          "length": "47338",
+          "download": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "bytes_written": 50896,
+            "sha256": "f75395aa8b17827474439d45438476153b9791e1cbb37f5e088f31d3e5dece4d"
+          },
+          "local_file": "scout_morse_pdf_20201109233656.pdf"
+        },
+        {
+          "timestamp": "20240112143834",
+          "statuscode": "200",
+          "mimetype": "application/pdf",
+          "original": "http://scout.o.oo7.jp/mourusu.pdf",
+          "archive_url": "https://web.archive.org/web/20240112143834/http://scout.o.oo7.jp/mourusu.pdf",
+          "digest": "FF4NBBIW4AOKIKN24VZ3S7TZWVKUI6LW",
+          "length": "51719",
+          "download": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "bytes_written": 50896,
+            "sha256": "f75395aa8b17827474439d45438476153b9791e1cbb37f5e088f31d3e5dece4d"
+          },
+          "local_file": "scout_morse_pdf_20240112143834.pdf"
+        },
+        {
+          "timestamp": "20240807023050",
+          "statuscode": "200",
+          "mimetype": "application/pdf",
+          "original": "http://scout.o.oo7.jp/mourusu.pdf",
+          "archive_url": "https://web.archive.org/web/20240807023050/http://scout.o.oo7.jp/mourusu.pdf",
+          "digest": "FF4NBBIW4AOKIKN24VZ3S7TZWVKUI6LW",
+          "length": "48077",
+          "download": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "bytes_written": 50896,
+            "sha256": "f75395aa8b17827474439d45438476153b9791e1cbb37f5e088f31d3e5dece4d"
+          },
+          "local_file": "scout_morse_pdf_20240807023050.pdf"
+        },
+        {
+          "timestamp": "20240910032928",
+          "statuscode": "200",
+          "mimetype": "application/pdf",
+          "original": "http://scout.o.oo7.jp/mourusu.pdf",
+          "archive_url": "https://web.archive.org/web/20240910032928/http://scout.o.oo7.jp/mourusu.pdf",
+          "digest": "FF4NBBIW4AOKIKN24VZ3S7TZWVKUI6LW",
+          "length": "51719",
+          "download": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "bytes_written": 50896,
+            "sha256": "f75395aa8b17827474439d45438476153b9791e1cbb37f5e088f31d3e5dece4d"
+          },
+          "local_file": "scout_morse_pdf_20240910032928.pdf"
+        },
+        {
+          "timestamp": "20241117185940",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "original": "http://scout.o.oo7.jp/mourusu.pdf",
+          "archive_url": "https://web.archive.org/web/20241117185940/http://scout.o.oo7.jp/mourusu.pdf",
+          "digest": "FF4NBBIW4AOKIKN24VZ3S7TZWVKUI6LW",
+          "length": "619",
+          "download": {
+            "http_status": 200,
+            "content_type": "application/pdf",
+            "bytes_written": 50896,
+            "sha256": "f75395aa8b17827474439d45438476153b9791e1cbb37f5e088f31d3e5dece4d"
+          },
+          "local_file": "scout_morse_pdf_20241117185940.bin"
+        }
+      ],
+      "lookup_error": null
+    },
+    {
+      "name": "soumu_radio_regulations",
+      "url": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+      "snapshots": [
+        {
+          "timestamp": "20220511233837",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20220511233837/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "ELO57AZMI5PMLXIINEALUEZWBQU5E6IW",
+          "length": "136396",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1094539,
+            "sha256": "f4b5cd37efa8c9bc09f76b062d8405446700fb1418b625d756fe69dd53a7d552"
+          },
+          "local_file": "soumu_radio_regulations_20220511233837.html"
+        },
+        {
+          "timestamp": "20220511233844",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20220511233844/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "ELO57AZMI5PMLXIINEALUEZWBQU5E6IW",
+          "length": "136392",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1094537,
+            "sha256": "1d297afda26d589c72219ab37aab791c0a0f021c1828df5cc5dc24eb5f843a6e"
+          },
+          "local_file": "soumu_radio_regulations_20220511233844.html"
+        },
+        {
+          "timestamp": "20220605080518",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20220605080518/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "ELO57AZMI5PMLXIINEALUEZWBQU5E6IW",
+          "length": "112737",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1094558,
+            "sha256": "0ae7cedd46d6496c32e938817af20534786fce9f9e61930bac0050dd2fb952eb"
+          },
+          "local_file": "soumu_radio_regulations_20220605080518.html"
+        },
+        {
+          "timestamp": "20220701131129",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20220701131129/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "MYQ7QMEKYQBNFWJCKQZL6WBYXVUDUWC3",
+          "length": "130621",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1052683,
+            "sha256": "f85afeacefd8871cc98f18e9197d9592ba8bc938e0276c6b758f806cbbeacb8d"
+          },
+          "local_file": "soumu_radio_regulations_20220701131129.html"
+        },
+        {
+          "timestamp": "20220716011035",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20220716011035/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "ELO57AZMI5PMLXIINEALUEZWBQU5E6IW",
+          "length": "112727",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1094551,
+            "sha256": "21bfbedc4ae8a6f5312d35f0a0d04e8eabbb239e32336d6e75d6806c90e60e36"
+          },
+          "local_file": "soumu_radio_regulations_20220716011035.html"
+        },
+        {
+          "timestamp": "20220718014108",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20220718014108/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "ELO57AZMI5PMLXIINEALUEZWBQU5E6IW",
+          "length": "112731",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1094562,
+            "sha256": "96c4554f75ebb36ec2459321e041bf770d96d797e27bf9600b7930bdce20690a"
+          },
+          "local_file": "soumu_radio_regulations_20220718014108.html"
+        },
+        {
+          "timestamp": "20221210041646",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20221210041646/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "ELO57AZMI5PMLXIINEALUEZWBQU5E6IW",
+          "length": "112748",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1094558,
+            "sha256": "1e91c35f2c10ad8a88966eeb2b908049272179d76f60f38112a7290033fa352a"
+          },
+          "local_file": "soumu_radio_regulations_20221210041646.html"
+        },
+        {
+          "timestamp": "20221221053947",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20221221053947/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "ELO57AZMI5PMLXIINEALUEZWBQU5E6IW",
+          "length": "112748",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1094555,
+            "sha256": "70eca5224ad93b2eceeb01fd08f3cb6028f69cc62c3f648d89a1755eae78ad84"
+          },
+          "local_file": "soumu_radio_regulations_20221221053947.html"
+        },
+        {
+          "timestamp": "20230603222303",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20230603222303/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "DWEFFNYWSBFBK6WHPSLHMNUIRZZRJL7J",
+          "length": "155992",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1106826,
+            "sha256": "6f4d5978eb2f4ac5caf3abb8f4b5b484b793f8c1529225d2ff341493a5a8aac9"
+          },
+          "local_file": "soumu_radio_regulations_20230603222303.html"
+        },
+        {
+          "timestamp": "20230609170802",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20230609170802/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "LXKSLQAPG7YKU2A4SQLBVBLJ66FQAX5R",
+          "length": "130865",
+          "download": {
+            "http_status": 200,
+            "content_type": "text/html",
+            "bytes_written": 1052912,
+            "sha256": "3f047ccd8715425b253fc2836cb42d3f64a1b58d6c29e8fca5154247a14a0d54"
+          },
+          "local_file": "soumu_radio_regulations_20230609170802.html"
+        },
+        {
+          "timestamp": "20230629112541",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20230629112541/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "DWEFFNYWSBFBK6WHPSLHMNUIRZZRJL7J",
+          "length": "114734",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20230629112541/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003E72BB0>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        },
+        {
+          "timestamp": "20231014063752",
+          "statuscode": "-",
+          "mimetype": "warc/revisit",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20231014063752/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "DWEFFNYWSBFBK6WHPSLHMNUIRZZRJL7J",
+          "length": "656",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20231014063752/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003E872B0>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        },
+        {
+          "timestamp": "20240615002526",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20240615002526/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "EHT6G3QHEQSYHX5H53555B6XI47DX5XD",
+          "length": "128469",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20240615002526/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003E87C40>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        },
+        {
+          "timestamp": "20241031225011",
+          "statuscode": "301",
+          "mimetype": "unk",
+          "original": "http://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20241031225011/http://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+          "length": "245",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20241031225011/http://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003E72700>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        },
+        {
+          "timestamp": "20250629134442",
+          "statuscode": "403",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20250629134442/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "3BPUMJVWFOTG3X4TEP3C2CQSK6MMCRHJ",
+          "length": "1949",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250629134442/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003E87B20>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        },
+        {
+          "timestamp": "20250812172043",
+          "statuscode": "403",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20250812172043/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "6CSAOZQURVMMKWS3L72SXXJH3IWMVOS4",
+          "length": "1734",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20250812172043/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003E87280>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        },
+        {
+          "timestamp": "20251105042305",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20251105042305/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "GXUSRA6OO7OS4SVOW6KN5FD2ZHQBECRH",
+          "length": "109310",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251105042305/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003EA5640>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        },
+        {
+          "timestamp": "20251117033650",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20251117033650/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "GXUSRA6OO7OS4SVOW6KN5FD2ZHQBECRH",
+          "length": "109293",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20251117033650/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003EAD040>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        },
+        {
+          "timestamp": "20260509172324",
+          "statuscode": "200",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20260509172324/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "IY4ZKF5CT4QVNSBFS7XSZF3CTXQKB4FB",
+          "length": "216601",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260509172324/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003EADA00>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        },
+        {
+          "timestamp": "20260804141421",
+          "statuscode": "403",
+          "mimetype": "text/html",
+          "original": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "archive_url": "https://web.archive.org/web/20260804141421/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+          "digest": "MCPLTD7KGJJNPRTDGPNP4W2UYPHULVJQ",
+          "length": "2039",
+          "download": null,
+          "download_error": "ConnectionError: HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /web/20260804141421/https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000000003EA5580>: Failed to establish a new connection: [WinError 10061] 対象のコンピューターによって拒否されたため、接続できませんでした。'))"
+        }
+      ],
+      "lookup_error": null
+    }
+  ],
+  "notes": [
+    "A CDX snapshot record does not prove that archived content is complete or authentic.",
+    "Review downloaded content and compare it with the specific dataset claim.",
+    "No live archive result is implied until this script completes successfully online."
+  ]
+}
