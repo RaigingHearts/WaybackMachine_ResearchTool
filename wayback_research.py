@@ -17,16 +17,36 @@ import time
 
 TARGETS = [
     {
-        "name": "morseqcode",
-        "url": "http://www.ab.cyberhome.ne.jp/~vocj/detasyu/morseqcode.htm",
+        "name": "soumu_radio_regulations",
+        "url": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+    },
+    {
+        "name": "jarl_morse_2017",
+        "url": "https://www.jarl.org/Japanese/A_Shiryo/A-C_Morse/morse_2017.pdf",
     },
     {
         "name": "scout_morse_pdf",
         "url": "http://scout.o.oo7.jp/mourusu.pdf",
     },
     {
-        "name": "soumu_radio_regulations",
-        "url": "https://www.tele.soumu.go.jp/horei/law_honbun/72393000.html",
+        "name": "a1club_cw",
+        "url": "https://a1club.org/info/CW.htm",
+    },
+    {
+        "name": "a1club_japanese_morse",
+        "url": "https://a1club.org/info/jap.htm",
+    },
+    {
+        "name": "morseqcode",
+        "url": "http://www.ab.cyberhome.ne.jp/~vocj/detasyu/morseqcode.htm",
+    },
+    {
+        "name": "ksklog_v7_morse",
+        "url": "http://ksklog.blog108.fc2.com/blog-entry-966.html",
+    },
+    {
+        "name": "uncyclopedia_v7_morse",
+        "url": "https://ja.uncyclopedia.info/wiki/%E3%83%A2%E3%83%BC%E3%83%AB%E3%82%B9%E6%B7%AB%E8%AA%9E",
     },
 ]
 
