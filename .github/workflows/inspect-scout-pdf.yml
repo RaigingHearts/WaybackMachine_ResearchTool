@@ -1,0 +1,32 @@
+name: Inspect archived scout PDF
+
+on:
+  push:
+    branches:
+      - work/wayback-research-tool
+    paths:
+      - ".github/workflows/inspect-scout-pdf.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Install PDF utilities
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+      - name: Inspect PDF metadata and extract text
+        run: |
+          pdf="doc/scout_morse_pdf_20201109233656.pdf"
+          file "$pdf"
+          pdfinfo "$pdf"
+          pdftotext -layout "$pdf" /tmp/scout-morse.txt
+          echo "===== EXTRACTED TEXT BEGIN ====="
+          cat /tmp/scout-morse.txt
+          echo "===== EXTRACTED TEXT END ====="
