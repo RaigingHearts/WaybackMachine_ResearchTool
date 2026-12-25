@@ -43,6 +43,11 @@ class WaybackResearchTests(unittest.TestCase):
             )],
             RuntimeError("simulated CDX failure"),
             [],
+            [],
+            [],
+            [],
+            [],
+            [],
         ]
         download.return_value = {
             "http_status": 200,
@@ -57,10 +62,11 @@ class WaybackResearchTests(unittest.TestCase):
             with open(report_path, encoding="utf-8") as stream:
                 saved_report = json.load(stream)
 
-        self.assertEqual(len(report["targets"]), 3)
+        self.assertEqual(len(report["targets"]), 8)
         self.assertEqual(len(saved_report["targets"][0]["snapshots"]), 1)
         self.assertIsNotNone(saved_report["targets"][1]["lookup_error"])
-        self.assertEqual(saved_report["targets"][2]["snapshots"], [])
+        self.assertEqual(saved_report["targets"][7]["snapshots"], [])
+        self.assertEqual(lookup.call_count, 8)
         self.assertEqual(download.call_count, 1)
 
 
