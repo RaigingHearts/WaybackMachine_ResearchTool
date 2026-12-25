@@ -10,6 +10,10 @@ import wayback_research as wr
 
 
 class WaybackResearchTests(unittest.TestCase):
+    def test_all_dataset_reference_sources_are_configured(self):
+        self.assertEqual(len(wr.TARGETS), 8)
+        self.assertEqual(len({target["url"] for target in wr.TARGETS}), 8)
+
     def test_snapshot_metadata_keeps_available_fields(self):
         snapshot = SimpleNamespace(
             timestamp="20180102030405",
